@@ -1,0 +1,16 @@
+```python
+import random
+
+names = ['Alice', 'Bob', 'Charlie', 'David', 'Eve']
+ages = [18, 22, 25, 30, 35]
+
+random_name = random.choice(names)
+random_age = random.choice(ages)
+
+print(f"{random_name} is {random_age} years old.")
+
+if random_age < 25:
+    print(f"{random_name} is a young adult.")
+else:
+    print(f"{random_name} is an adult.")
+```
